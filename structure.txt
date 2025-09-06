@@ -1,0 +1,15 @@
+ChatGPTOverlay/
+├── src/
+│   └── com.example.chatgptoverlay/
+│       ├── MainActivity.kt
+│       └── OverlayService.kt
+├── res/
+│   ├── layout/
+│   │   ├── bubble_layout.xml
+│   │   └── chat_overlay_layout.xml
+│   └── drawable/
+│       ├── ic_chat_bubble.png      (আপনার আইকন)
+│       ├── bubble_background.xml
+│       └── overlay_background.xml
+├── AndroidManifest.xml
+└── build.gradle
